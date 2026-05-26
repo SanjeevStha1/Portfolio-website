@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sanjeev Shrestha — Student at Islington College">
+  <!-- Open Graph Metadata -->
+  <meta property="og:title" content="Sanjeev Shrestha — Portfolio">
+  <meta property="og:description"
+    content="Computing with AI student passionate about machine learning and software development.">
+  <meta property="og:image" content="https://yourdomain.com/assets/og-preview.png">
+  <meta property="og:url" content="https://yourdomain.com">
+  <meta property="og:type" content="website">
+
+  <!-- Twitter Card Metadata -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sanjeev Shrestha — Portfolio">
+  <meta name="twitter:description" content="Computing with AI student passionate about machine learning.">
+  <meta name="twitter:image" content="https://yourdomain.com/assets/og-preview.png">
+
+  <title>Sanjeev Shrestha</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600;700&family=Fira+Code:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+</head>
+
+<body>
+  <div class="grid-bg" aria-hidden="true"></div>
+  <div class="mouse-glow" id="mouse-glow" aria-hidden="true"></div>
+  <div class="crt-overlay" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a href="#hero" class="logo">&lt;_&gt;</a>
+
+    <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"
+      aria-label="Open menu">
+      <span class="nav-toggle__bar" aria-hidden="true"></span>
+      <span class="nav-toggle__bar" aria-hidden="true"></span>
+      <span class="nav-toggle__bar" aria-hidden="true"></span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <ul class="nav-list">
+        <li><a href="#hero" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#certificates" class="nav-link">Certs</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to light mode"
+        title="Toggle theme">
+        <span class="theme-toggle__icon" aria-hidden="true">☀</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero__grid">
+        <div class="hero__content">
+          <p class="hero__label">// portfolio.init()</p>
+          <h1 class="hero__name">Sanjeev Shrestha</h1>
+          <p class="hero__role">BSc (Hons) Computing with AI — Islington College</p>
+          <p class="hero__tagline">
+            CS student passionate about AI, machine learning, and building things that matter.
+          </p>
+
+          <ul class="hero__chips" aria-label="Quick info">
+            <li class="hero__chip">ai & ml</li>
+            <li class="hero__chip">python · java</li>
+            <li class="hero__chip">islington college </li>
+          </ul>
+
+          <div class="hero__actions">
+            <a href="#about" class="btn btn--primary">About me</a>
+            <a href="#skills" class="btn btn--ghost">View skills</a>
+          </div>
+        </div>
+
+        <div class="hero-terminal terminal-box" aria-label="Interactive Terminal Console">
+          <div class="terminal-box__header">
+            <div class="terminal-box__buttons">
+              <span class="terminal-box__btn"></span>
+              <span class="terminal-box__btn"></span>
+              <span class="terminal-box__btn"></span>
+            </div>
+            <span class="terminal-box__title">guest@sanjeev-portfolio:~</span>
+          </div>
+          <div class="terminal-box__body terminal-console" id="hero-terminal-console">
+            <div class="terminal-console__output" id="terminal-output"></div>
+            <form class="terminal-console__input-row" id="terminal-form">
+              <span class="terminal-console__prompt">guest@portfolio:~$</span>
+              <input type="text" id="terminal-input" class="terminal-console__input" autocomplete="off" autofocus
+                aria-label="Terminal input">
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true">
+      <span class="section-divider__line"></span>
+      <span class="section-divider__label">01 // about</span>
+      <span class="section-divider__line"></span>
+    </div>
+
+    <section class="section about reveal-on-scroll" id="about">
+      <div class="section__inner">
+        <h2 class="section__title"><span class="section__prefix">01.</span> about</h2>
+
+        <div class="about__grid">
+          <div class="about__photo">
+            <!-- Swap this block for: <img src="images/your-photo.jpg" alt="Sanjeev Shrestha" class="about__image"> -->
+            <!-- <div class="about__photo-placeholder" aria-hidden="true">
+              <span>SS</span>
+            </div> -->
+            <img src="assets/photo.jpg" alt="Sanjeev Shrestha" class="about__image">
+          </div>
+
+          <div class="about__content">
+            <p class="about__bio">
+              I'm Sanjeev Shrestha, a 2nd year BSc (Hons) Computing with AI student at Islington College, Kathmandu. I'm
+              passionate about artificial intelligence, machine learning, and software development. I enjoy solving real
+              problems through code and am constantly learning.
+            </p>
+
+            <dl class="about__facts">
+              <div class="about__fact">
+                <dt>Status</dt>
+                <dd>2nd Year Student</dd>
+              </div>
+              <div class="about__fact">
+                <dt>College</dt>
+                <dd>Islington College</dd>
+              </div>
+              <div class="about__fact">
+                <dt>Degree</dt>
+                <dd>BSc (Hons) Computing with AI</dd>
+              </div>
+              <div class="about__fact">
+                <dt>Focus</dt>
+                <dd>AI & Machine Learning</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true">
+      <span class="section-divider__line"></span>
+      <span class="section-divider__label">02 // skills</span>
+      <span class="section-divider__line"></span>
+    </div>
+
+    <section class="section skills reveal-on-scroll" id="skills">
+      <div class="section__inner">
+        <h2 class="section__title"><span class="section__prefix">02.</span> skills</h2>
+        <p class="skills__intro">// modules currently loaded — actively building and expanding</p>
+
+        <div class="skills__grid">
+
+          <div class="skill-icon-card">
+            <i class="ti ti-brand-python skill-icon-card__icon" aria-hidden="true"></i>
+            <span class="skill-icon-card__name">Python</span>
+            <span class="skill-icon-card__badge">advanced</span>
+          </div>
+
+          <div class="skill-icon-card">
+            <i class="ti ti-coffee skill-icon-card__icon" aria-hidden="true"></i>
+            <span class="skill-icon-card__name">Java</span>
+            <span class="skill-icon-card__badge">intermediate</span>
+          </div>
+
+          <div class="skill-icon-card">
+            <i class="ti ti-brand-html5 skill-icon-card__icon" aria-hidden="true"></i>
+            <span class="skill-icon-card__name">HTML</span>
+            <span class="skill-icon-card__badge">advanced</span>
+          </div>
+
+          <div class="skill-icon-card">
+            <i class="ti ti-brand-css3 skill-icon-card__icon" aria-hidden="true"></i>
+            <span class="skill-icon-card__name">CSS</span>
+            <span class="skill-icon-card__badge">advanced</span>
+          </div>
+
+          <div class="skill-icon-card">
+            <i class="ti ti-brand-javascript skill-icon-card__icon" aria-hidden="true"></i>
+            <span class="skill-icon-card__name">JavaScript</span>
+            <span class="skill-icon-card__badge">intermediate</span>
+          </div>
+
+          <div class="skill-icon-card">
+            <i class="ti ti-brand-github skill-icon-card__icon" aria-hidden="true"></i>
+            <span class="skill-icon-card__name">GitHub</span>
+            <span class="skill-icon-card__badge">comfortable</span>
+          </div>
+
+          <div class="skill-icon-card skill-icon-card--learning">
+            <i class="ti ti-database skill-icon-card__icon" aria-hidden="true"></i>
+            <span class="skill-icon-card__name">SQL</span>
+            <span class="skill-icon-card__badge">beginner</span>
+          </div>
+
+          <div class="skill-icon-card">
+            <i class="ti ti-cloud skill-icon-card__icon" aria-hidden="true"></i>
+            <span class="skill-icon-card__name">AWS</span>
+            <span class="skill-icon-card__badge">certified</span>
+          </div>
+
+          <div class="skill-icon-card skill-icon-card--learning">
+            <i class="ti ti-wifi skill-icon-card__icon" aria-hidden="true"></i>
+            <span class="skill-icon-card__name">IoT</span>
+            <span class="skill-icon-card__badge">exploring</span>
+          </div>
+
+          <div class="skill-icon-card skill-icon-card--learning">
+            <i class="ti ti-brain skill-icon-card__icon" aria-hidden="true"></i>
+            <span class="skill-icon-card__name">ML / AI</span>
+            <span class="skill-icon-card__badge">learning…</span>
+          </div>
+
+          <div class="skill-icon-card">
+            <i class="ti ti-brand-git skill-icon-card__icon" aria-hidden="true"></i>
+            <span class="skill-icon-card__name">Git</span>
+            <span class="skill-icon-card__badge">beginner</span>
+          </div>
+
+
+
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true">
+      <span class="section-divider__line"></span>
+      <span class="section-divider__label">03 // education</span>
+      <span class="section-divider__line"></span>
+    </div>
+
+    <section class="section education reveal-on-scroll" id="education">
+      <div class="section__inner">
+        <h2 class="section__title"><span class="section__prefix">03.</span> education</h2>
+        <p class="education__intro">// academic background and qualifications</p>
+
+        <div class="education__timeline">
+
+          <article class="edu-card">
+            <div class="edu-card__aside">
+              <span class="edu-card__year">2025 – present</span>
+              <div class="edu-card__line" aria-hidden="true"></div>
+            </div>
+            <div class="edu-card__body glass-panel border-beam">
+              <div class="edu-card__header">
+                <span class="edu-tag">islington college</span>
+              </div>
+              <h3 class="edu-card__degree">BSc (Hons) Computing with AI</h3>
+              <p class="edu-card__detail">Affiliated with London Metropolitan University. Specialising in artificial
+                intelligence, machine learning, and software engineering.</p>
+              <ul class="edu-card__meta">
+                <li><span class="edu-card__meta-key">status:</span>2nd year (ongoing)</li>
+                <li><span class="edu-card__meta-key">location:</span> Kamalpokhari, Kathmandu</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="edu-card">
+            <div class="edu-card__aside">
+              <span class="edu-card__year">2022 – 2024</span>
+              <div class="edu-card__line" aria-hidden="true"></div>
+            </div>
+            <div class="edu-card__body glass-panel border-beam">
+              <div class="edu-card__header">
+                <span class="edu-tag">global college international</span>
+              </div>
+              <h3 class="edu-card__degree">A Level — Cambridge International</h3>
+              <p class="edu-card__detail">Mathematics A* · Physics A · Computer Science A · Chemistry B
+              </p>
+              <ul class="edu-card__meta">
+                <li><span class="edu-card__meta-key">board:</span> Cambridge (CAIE)</li>
+                <li><span class="edu-card__meta-key">location:</span> Mid-Baneshwor, Kathmandu</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="edu-card">
+            <div class="edu-card__aside">
+              <span class="edu-card__year">– 2022</span>
+              <div class="edu-card__line edu-card__line--last" aria-hidden="true"></div>
+            </div>
+            <div class="edu-card__body glass-panel border-beam">
+              <div class="edu-card__header">
+                <span class="edu-tag">supreme international school</span>
+              </div>
+              <h3 class="edu-card__degree">SEE (Secondary Education Examination)</h3>
+              <p class="edu-card__detail">Completed secondary education with distinction. Strong foundation in science
+                and mathematics.
+              </p>
+              <ul class="edu-card__meta">
+                <li><span class="edu-card__meta-key">gpa:</span> 3.85</li>
+                <li><span class="edu-card__meta-key">location:</span> Chabahil, Kathmandu</li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Scroll targets for nav (content added in later steps) -->
+    <div class="section-divider" aria-hidden="true">
+      <span class="section-divider__line"></span>
+      <span class="section-divider__label">04 // certificates</span>
+      <span class="section-divider__line"></span>
+    </div>
+
+    <section class="section certificates reveal-on-scroll" id="certificates">
+      <div class="section__inner">
+        <h2 class="section__title"><span class="section__prefix">04.</span> certificates</h2>
+        <p class="certificates__intro">// verified qualifications and credentials</p>
+        <div class="cert-list">
+
+          <div class="cert-group">
+            <div class="cert-group__header">
+              <span class="cert-group__issuer">harvard university</span>
+              <span class="cert-group__count">1 certificate</span>
+            </div>
+            <ul class="cert-group__list">
+              <li class="cert-item">
+                <span class="cert-item__tree">└──</span>
+                <span class="cert-item__name">CS50P — Python Programming</span>
+                <span class="cert-item__year">2025</span>
+                <a href="https://certificates.cs50.io/995838da-4770-4655-b58a-4b16c2a53659.png?size=letter"
+                  target="_blank" rel="noopener noreferrer" class="cert-item__link">&lt;verify_&gt;</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="cert-group">
+            <div class="cert-group__header">
+              <span class="cert-group__issuer">deerwalk institute of technology</span>
+              <span class="cert-group__count">1 certificate</span>
+            </div>
+            <ul class="cert-group__list">
+              <li class="cert-item">
+                <span class="cert-item__tree">└──</span>
+                <span class="cert-item__name">Data Science & Machine Learning</span>
+                <span class="cert-item__year">2025</span>
+                <a href="assets/Certificate DSML Python-1.png" class="cert-item__link">&lt;verify_&gt;</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="cert-group">
+            <div class="cert-group__header">
+              <span class="cert-group__issuer">amazon web services</span>
+              <span class="cert-group__count">4 certificates</span>
+            </div>
+            <ul class="cert-group__list">
+              <li class="cert-item">
+                <span class="cert-item__tree">├──</span>
+                <span class="cert-item__name">Cloud Foundations</span>
+                <span class="cert-item__year">2026</span>
+                <a href="https://www.credly.com/badges/4238f609-6ee3-4c6e-b408-9b96df39e990/public_url" target="_blank"
+                  class="cert-item__link">&lt;verify_&gt;</a>
+              </li>
+              <li class="cert-item">
+                <span class="cert-item__tree">├──</span>
+                <span class="cert-item__name">Generative AI Foundations</span>
+                <span class="cert-item__year">2026</span>
+                <a href="https://www.credly.com/badges/1e911c38-9085-4c2c-a88c-01e8ec863c8e/public_url" target="_blank"
+                  class="cert-item__link">&lt;verify_&gt;</a>
+              </li>
+              <li class="cert-item">
+                <span class="cert-item__tree">├──</span>
+                <span class="cert-item__name">Machine Learning Foundations</span>
+                <span class="cert-item__year">2026</span>
+                <a href="https://www.credly.com/badges/79aaca8e-3122-4422-9417-201e4147a334/public_url" target="_blank"
+                  class="cert-item__link">&lt;verify_&gt;</a>
+              </li>
+              <li class="cert-item">
+                <span class="cert-item__tree">└──</span>
+                <span class="cert-item__name">Machine Learning for Natural Language Processing</span>
+                <span class="cert-item__year">2026</span>
+                <a href="https://www.credly.com/badges/d0843962-a343-46ba-a234-faf8d48cc420/public_url" target="_blank"
+                  class="cert-item__link">&lt;verify_&gt;</a>
+              </li>
+            </ul>
+          </div>
+
+
+          <div class="cert-list__footer">
+            <a href="https://www.linkedin.com/in/sanjeev-shrestha-28117b2aa/" target="_blank" rel="noopener noreferrer"
+              class="btn btn--ghost btn--small">
+              view all on LinkedIn &rarr;
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <div class="section-divider" aria-hidden="true">
+      <span class="section-divider__line"></span>
+      <span class="section-divider__label">05 // projects</span>
+      <span class="section-divider__line"></span>
+    </div>
+
+    <section class="section projects reveal-on-scroll" id="projects">
+      <div class="section__inner">
+        <h2 class="section__title"><span class="section__prefix">05.</span> projects</h2>
+        <p class="projects__intro">// things i've built — more in progress</p>
+
+        <div class="project-list">
+
+          <article class="project-list__item">
+            <div class="project-list__header">
+              <div class="project-list__dots">
+                <span class="project-list__dot project-list__dot--r"></span>
+                <span class="project-list__dot project-list__dot--y"></span>
+                <span class="project-list__dot project-list__dot--g"></span>
+              </div>
+              <span class="project-list__status">status: stable</span>
+            </div>
+            <div class="project-list__body">
+              <div class="project-list__info">
+                <span class="project-list__category">python · cli</span>
+                <h3 class="project-list__title">MedStore Pvt. Ltd.</h3>
+                <p class="project-list__desc">CLI-based medicine inventory management system. Tracks stock levels,
+                  handles
+                  sales and restocking, supports adding new medicines, and auto-generates unique bills for every
+                  transaction.</p>
+                <ul class="project-list__tags">
+                  <li class="project-tag">Python</li>
+                  <li class="project-tag">CLI</li>
+                  <li class="project-tag">File I/O</li>
+                </ul>
+              </div>
+              <div class="project-list__actions">
+                <a href="https://github.com/SanjeevStha1/MedStore" target="_blank" rel="noopener noreferrer"
+                  class="btn btn--ghost btn--small">
+                  <i class="ti ti-brand-github" aria-hidden="true"></i> github
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-list__item">
+            <div class="project-list__header">
+              <div class="project-list__dots">
+                <span class="project-list__dot project-list__dot--r"></span>
+                <span class="project-list__dot project-list__dot--y"></span>
+                <span class="project-list__dot project-list__dot--g"></span>
+              </div>
+              <span class="project-list__status">status: stable</span>
+            </div>
+            <div class="project-list__body">
+              <div class="project-list__info">
+                <span class="project-list__category">java · desktop</span>
+                <h3 class="project-list__title">AI Model Subscription Manager</h3>
+                <p class="project-list__desc">Desktop GUI application built with Java Swing and AWT. Manages personal
+                  and
+                  pro plan AI model subscriptions, tracks token usage and available slots, and lets users purchase
+                  additional tokens or slots.</p>
+                <ul class="project-list__tags">
+                  <li class="project-tag">Java</li>
+                  <li class="project-tag">Swing</li>
+                  <li class="project-tag">AWT</li>
+                  <li class="project-tag">ArrayList</li>
+                </ul>
+              </div>
+              <div class="project-list__actions">
+                <a href="https://github.com/SanjeevStha1/AI-Model-Subscription-System" target="_blank"
+                  rel="noopener noreferrer" class="btn btn--ghost btn--small">
+                  <i class="ti ti-brand-github" aria-hidden="true"></i> github
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-list__item">
+            <div class="project-list__header">
+              <div class="project-list__dots">
+                <span class="project-list__dot project-list__dot--r"></span>
+                <span class="project-list__dot project-list__dot--y"></span>
+                <span class="project-list__dot project-list__dot--g"></span>
+              </div>
+              <span class="project-list__status">status: stable</span>
+            </div>
+            <div class="project-list__body">
+              <div class="project-list__info">
+                <span class="project-list__category">web · html css js</span>
+                <h3 class="project-list__title">Personal Portfolio</h3>
+                <p class="project-list__desc">This portfolio — built with pure HTML, CSS, and JavaScript. Features
+                  dark/light theme switching, an interactive terminal console, scroll animations, and a fully responsive
+                  layout.</p>
+                <ul class="project-list__tags">
+                  <li class="project-tag">HTML5</li>
+                  <li class="project-tag">CSS3</li>
+                  <li class="project-tag">JavaScript</li>
+                </ul>
+              </div>
+              <div class="project-list__actions">
+                <a href="https://github.com/SanjeevStha1/Portfolio-website" target="_blank" rel="noopener noreferrer"
+                  class="btn btn--ghost btn--small">
+                  <i class="ti ti-brand-github" aria-hidden="true"></i> github
+                </a>
+                <a href="index.html" class="btn btn--primary btn--small">
+                  <i class="ti ti-external-link" aria-hidden="true"></i> live
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="project-list__footer">
+          <a href="https://github.com/SanjeevStha1" target="_blank" rel="noopener noreferrer"
+            class="btn btn--ghost btn--small">
+            more projects on github &rarr;
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true">
+      <span class="section-divider__line"></span>
+      <span class="section-divider__label">06 // experience</span>
+      <span class="section-divider__line"></span>
+    </div>
+
+    <section class="section experience reveal-on-scroll" id="experience">
+      <div class="section__inner">
+        <h2 class="section__title"><span class="section__prefix">06.</span> experience</h2>
+        <p class="experience__intro">// where i've applied my skills in the real world</p>
+
+        <div class="experience__list">
+
+          <article class="exp-card">
+            <div class="exp-card__aside">
+              <span class="exp-card__year">2024 – 2025</span>
+              <div class="exp-card__line exp-card__line--last" aria-hidden="true"></div>
+            </div>
+            <div class="exp-card__body glass-panel border-beam">
+              <div class="exp-card__header">
+                <div>
+                  <span class="exp-tag">supreme international school</span>
+                  <span class="exp-card__type">part-time</span>
+                </div>
+                <span class="exp-card__duration">~1 year</span>
+              </div>
+              <h3 class="exp-card__title">Mathematics Tutor</h3>
+              <p class="exp-card__detail">Taught mathematics to Grade 8 and 9 students on a part-time basis. Helped
+                students build strong problem-solving foundations and improve their understanding of core mathematical
+                concepts.</p>
+              <ul class="exp-card__tags">
+                <li class="project-tag">Teaching</li>
+                <li class="project-tag">Mathematics</li>
+                <li class="project-tag">Grade 8 & 9</li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true">
+      <span class="section-divider__line"></span>
+      <span class="section-divider__label">07 // contact</span>
+      <span class="section-divider__line"></span>
+    </div>
+
+    <section class="section contact reveal-on-scroll" id="contact">
+      <div class="section__inner">
+        <h2 class="section__title"><span class="section__prefix">07.</span> contact</h2>
+        <p class="contact__intro">// establish a connection to port 8080</p>
+
+        <div class="contact__layout">
+          <!-- Terminal Box Form -->
+          <div class="terminal-box glass-panel border-beam">
+            <div class="terminal-box__header">
+              <div class="terminal-box__buttons">
+                <span class="terminal-box__btn"></span>
+                <span class="terminal-box__btn"></span>
+                <span class="terminal-box__btn"></span>
+              </div>
+              <span class="terminal-box__title">sanjeev@portfolio:~ $ contact --send</span>
+            </div>
+
+            <form class="terminal-box__form" action="https://formspree.io/f/xjgzenbv" target="_blank" method="POST">
+              <div class="terminal-box__row">
+                <label for="contact-name" class="terminal-box__prompt">guest@portfolio:~$ name --input</label>
+                <input type="text" id="contact-name" name="name" class="terminal-box__input" placeholder="Your Name"
+                  required>
+              </div>
+
+              <div class="terminal-box__row">
+                <label for="contact-email" class="terminal-box__prompt">guest@portfolio:~$ email --input</label>
+                <input type="email" id="contact-email" name="email" class="terminal-box__input"
+                  placeholder="you@example.com" required>
+              </div>
+
+              <div class="terminal-box__row terminal-box__row--textarea">
+                <label for="contact-message" class="terminal-box__prompt">guest@portfolio:~$ message --input</label>
+                <textarea id="contact-message" name="message" class="terminal-box__input terminal-box__input--textarea"
+                  placeholder="Type your message here..." required></textarea>
+              </div>
+
+              <div class="terminal-box__footer">
+                <button type="submit" class="btn btn--primary btn--terminal">
+                  <span>&gt; execute send_msg</span>
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Social Channels Info -->
+          <div class="contact__channels">
+            <h3 class="contact__channels-title">// active communication protocols</h3>
+
+            <ul class="contact__links">
+              <li class="contact__link-item">
+                <span class="contact__link-label">email:</span>
+                <a href="mailto:sanjeevstha527@gmail.com" class="contact__link-url">sanjeevstha527@gmail.com</a>
+              </li>
+              <li class="contact__link-item">
+                <span class="contact__link-label">github:</span>
+                <a href="https://github.com/SanjeevStha1" target="_blank" rel="noopener noreferrer"
+                  class="contact__link-url">https://github.com/SanjeevStha1</a>
+              </li>
+              <li class="contact__link-item">
+                <span class="contact__link-label">linkedin:</span>
+                <a href="https://www.linkedin.com/in/sanjeev-shrestha-28117b2aa/" target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact__link-url">https://www.linkedin.com/in/sanjeev-shrestha-28117b2aa/</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <aside class="scroll-rail" id="scroll-rail" aria-label="Scroll navigation">
+    <div class="scroll-progress-track" aria-hidden="true">
+      <div class="scroll-progress-fill" id="scroll-progress-fill"></div>
+    </div>
+
+    <nav class="scroll-nav" aria-label="Quick jump">
+      <a href="#hero" class="scroll-dot is-active" data-section="hero" aria-label="Jump to Home">
+        <span class="scroll-dot__tooltip">Home</span>
+      </a>
+      <a href="#about" class="scroll-dot" data-section="about" aria-label="Jump to About">
+        <span class="scroll-dot__tooltip">About</span>
+      </a>
+      <a href="#skills" class="scroll-dot" data-section="skills" aria-label="Jump to Skills">
+        <span class="scroll-dot__tooltip">Skills</span>
+      </a>
+      <a href="#education" class="scroll-dot" data-section="education" aria-label="Jump to Education">
+        <span class="scroll-dot__tooltip">Education</span>
+      </a>
+      <a href="#certificates" class="scroll-dot" data-section="certificates" aria-label="Jump to Certificates">
+        <span class="scroll-dot__tooltip">Certificates</span>
+      </a>
+      <a href="#projects" class="scroll-dot" data-section="projects" aria-label="Jump to Projects">
+        <span class="scroll-dot__tooltip">Projects</span>
+      </a>
+      <a href="#experience" class="scroll-dot" data-section="experience" aria-label="Jump to Experience">
+        <span class="scroll-dot__tooltip">Experience</span>
+      </a>
+      <a href="#contact" class="scroll-dot" data-section="contact" aria-label="Jump to Contact">
+        <span class="scroll-dot__tooltip">Contact</span>
+      </a>
+    </nav>
+  </aside>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+
+      <div class="site-footer__card">
+        <div class="site-footer__avatar" aria-hidden="true">SS</div>
+        <div class="site-footer__info">
+          <p class="site-footer__name">Sanjeev Shrestha</p>
+          <p class="site-footer__role">BSc Computing with AI · Islington College · Kathmandu</p>
+        </div>
+        <div class="site-footer__socials" aria-label="Social media profiles">
+          <a href="https://github.com/SanjeevStha1" target="_blank" rel="noopener noreferrer" class="social-icon-link"
+            aria-label="GitHub">
+            <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+              </path>
+            </svg>
+          </a>
+          <a href="https://www.linkedin.com/in/sanjeev-shrestha-28117b2aa/" target="_blank" rel="noopener noreferrer"
+            class="social-icon-link" aria-label="LinkedIn">
+            <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </a>
+          <a href="https://www.instagram.com/itsmesanjeevstha/" target="_blank" rel="noopener noreferrer"
+            class="social-icon-link" aria-label="Instagram">
+            <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+          <a href="mailto:sanjeevstha527@gmail.com" class="social-icon-link" aria-label="Email">
+            <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p class="site-footer__text">
+          <span class="site-footer__prompt">&gt;</span>
+          © 2026 Sanjeev Shrestha
+        </p>
+        <p class="site-footer__status">// built with HTML · CSS · JS</p>
+      </div>
+
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
