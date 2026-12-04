@@ -9,6 +9,40 @@
   const navLinks = document.querySelectorAll(".nav-link");
   const scrollProgressFill = document.getElementById("scroll-progress-fill");
   const scrollDots = document.querySelectorAll(".scroll-dot");
+  const imageViewer = document.querySelector(".image-viewer");
+  const imageViewerImage = imageViewer.querySelector(".image-viewer__image");
+  const imageViewerClose = imageViewer.querySelector(".image-viewer__close");
+
+  document.querySelectorAll(".cert-item__link").forEach(function (link) {
+    link.addEventListener("click", function (event) {
+      const imagePath = new URL(link.href).pathname;
+
+      if (!/\.(png|jpe?g|gif|webp|avif|svg)$/i.test(imagePath)) {
+        return;
+      }
+
+      event.preventDefault();
+      const certificateName = link.closest(".cert-item").querySelector(".cert-item__name");
+      imageViewerImage.src = link.href;
+      imageViewerImage.alt = certificateName.textContent.trim();
+      imageViewer.showModal();
+    });
+  });
+
+  imageViewerClose.addEventListener("click", function () {
+    imageViewer.close();
+  });
+
+  imageViewer.addEventListener("click", function (event) {
+    if (event.target === imageViewer) {
+      imageViewer.close();
+    }
+  });
+
+  imageViewer.addEventListener("close", function () {
+    imageViewerImage.removeAttribute("src");
+    imageViewerImage.alt = "";
+  });
 
   function applyTheme(theme) {
     root.setAttribute("data-theme", theme);

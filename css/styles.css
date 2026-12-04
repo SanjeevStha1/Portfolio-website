@@ -1216,6 +1216,49 @@ body {
   padding-top: 0.5rem;
 }
 
+.image-viewer {
+  position: relative;
+  inset: 0;
+  max-width: 98vw;
+  max-height: 96vh;
+  margin: auto;
+  padding: 2.5rem 1rem 1rem;
+  border: 1px solid var(--panel-border);
+  border-radius: 0.75rem;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.image-viewer::backdrop {
+  background: rgba(0, 0, 0, 0.8);
+}
+
+.image-viewer__image {
+  display: block;
+  max-width: 94vw;
+  max-height: 90vh;
+  object-fit: contain;
+}
+
+.image-viewer__close {
+  position: absolute;
+  top: 0.4rem;
+  right: 0.4rem;
+  display: grid;
+  width: 2.5rem;
+  height: 2.5rem;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--bg);
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: 0 2px 12px rgba(var(--accent-rgb), 0.4);
+}
+
 @media (max-width: 768px) {
   .cert-item {
     grid-template-columns: 2rem 1fr auto;
